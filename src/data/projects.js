@@ -1,9 +1,9 @@
 export const projects = [
   {
     title: 'NDR Rescue',
-    category: 'GitHub project',
-    description: 'A project available in my GitHub portfolio.',
-    tags: ['GitHub'],
+    category: 'Full-stack project',
+    description: 'A WhatsApp-style chat agent that helps rescue failed cash-on-delivery orders. It can book re-attempts, handle address updates and returns, and hand over to a human through an operations console.',
+    tags: ['Python', 'Django', 'PostgreSQL'],
     art: 'orbit',
     featured: true,
     url: 'https://github.com/maheshthalari2609/ndr-rescue'
