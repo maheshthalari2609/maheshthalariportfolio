@@ -26,6 +26,3 @@ The production site is generated in dist/.
 - Replace public/resume.pdf with your latest résumé.
 - Add project images to public/images/ if you want to use screenshots.
 
-NDR Rescue currently uses the supplied repository link and a neutral description. Update its description and tags with your preferred project details.
-
-For hosting, use a static host with build command npm run build and output directory dist.
